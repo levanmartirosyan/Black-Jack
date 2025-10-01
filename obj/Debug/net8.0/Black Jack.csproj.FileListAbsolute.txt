@@ -1,0 +1,35 @@
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\bin\Debug\net8.0\Black Jack.exe
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\bin\Debug\net8.0\Black Jack.deps.json
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\bin\Debug\net8.0\Black Jack.runtimeconfig.json
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\bin\Debug\net8.0\Black Jack.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\bin\Debug\net8.0\Black Jack.pdb
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\obj\Debug\net8.0\Black Jack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\obj\Debug\net8.0\Black Jack.AssemblyInfoInputs.cache
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\obj\Debug\net8.0\Black Jack.AssemblyInfo.cs
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\obj\Debug\net8.0\Black Jack.csproj.CoreCompileInputs.cache
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\obj\Debug\net8.0\Black Jack.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\obj\Debug\net8.0\refint\Black Jack.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\obj\Debug\net8.0\Black Jack.pdb
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\obj\Debug\net8.0\Black Jack.genruntimeconfig.cache
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\Black Jack\Black Jack\obj\Debug\net8.0\ref\Black Jack.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\Black Jack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\Black Jack.AssemblyInfoInputs.cache
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\Black Jack.AssemblyInfo.cs
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\Black Jack.csproj.CoreCompileInputs.cache
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\Black Jack.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\refint\Black Jack.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\Black Jack.pdb
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\Black Jack.exe
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\Black Jack.deps.json
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\Black Jack.runtimeconfig.json
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\Black Jack.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\Black Jack.pdb
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\Black Jack.genruntimeconfig.cache
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\ref\Black Jack.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\Black Jack.csproj.AssemblyReference.cache
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\obj\Debug\net8.0\Black Jack.csproj.Up2Date
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\Services\Sounds\menu_select.wav
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\Services\Sounds\lose.wav
+C:\Users\levan\OneDrive\Рабочий стол\ItStep Back\BlackJack\Black Jack\bin\Debug\net8.0\Services\Sounds\win.wav
